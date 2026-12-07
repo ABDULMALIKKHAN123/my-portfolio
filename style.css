@@ -591,7 +591,7 @@ button {
 .resume-btn:hover {
   background: #1d4ed8;
 }
-.profile-photo {
+/* .profile-photo {
     width: 180px;
     height: 180px;
     object-fit: cover;
@@ -599,4 +599,56 @@ button {
     border: 3px solid #2563eb;
     display: block;
     margin: 0 auto 25px;
+} */
+
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
 }
+
+.hero-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.hero-image {
+    flex: 0 0 280px;
+}
+
+.profile-photo {
+    display: block;
+    width: 100%;
+    max-width: 280px;
+    height: 350px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 20px;
+    border: 3px solid #2563eb;
+    margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+    .hero-content {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .hero-image {
+        flex: auto;
+        width: 100%;
+    }
+
+    .profile-photo {
+        width: 210px;
+        height: 260px;
+    }
+
+    .hero-buttons,
+    .hero-socials {
+        justify-content: center;
+    }
+}
+
